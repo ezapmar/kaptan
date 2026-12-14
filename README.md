@@ -12,7 +12,7 @@ The poem is in copyright: show one or two lines per place, never the full text.
 
 Visits: Cloudflare Web Analytics, manual snippet at the end of `src/tpl.html` (this page only, not ucer.us).
 
-Street-level photos: `src/sokak.js`, files `site/foto/sokak-*.jpg`. Van de Poll (CC0), Agence Rol (public domain), Fortepan (CC BY-SA 3.0) and Commons; each card carries its own credit. Captions say "Temsilî" when the picture is not the place in the poem. The 1948 terrace is Café Capoulade (63 boulevard Saint-Michel): identified from the mirrored awning text and the Panthéon behind it.
+Street-level photos: `src/sokak.js`, files `site/foto/sokak-*.jpg`. Order per card: period photos first, present-day photos (caption starts with "Bugün.") next, aerial view last. Rule set by the owner on 14 December 2026 for anything added from then on: a period photo must date from 1951 or earlier and show the place itself; no look-alikes. Pictures already on the site that day (the "Temsilî" ones, 1952 aerials, 1965 booksellers) stay. Present-day photos also show the place itself. Sources and crops of the photos added that day: `docs/street-photos.json`; `python3 tools/street_photos.py` rebuilds them. Van de Poll (CC0), Agence Rol (public domain), Fortepan (CC BY-SA 3.0) and Commons; each card carries its own credit. Captions say "Temsilî" when the picture is not the place in the poem. The 1948 terrace is Café Capoulade (63 boulevard Saint-Michel): identified from the mirrored awning text and the Panthéon behind it.
 
 ## Change and publish
 
@@ -31,4 +31,4 @@ Street-level photos: `src/sokak.js`, files `site/foto/sokak-*.jpg`. Van de Poll 
 
 ## Records
 
-The verification log and the street photo sources for both sites are kept in `~/projects/attilailhan/docs/` (`VERIFICATION.md`, `street-photos.json`), the photo script in `~/projects/attilailhan/tools/`. Local git repository, no remote.
+The verification log for both sites is `~/projects/attilailhan/docs/VERIFICATION.md`. Sources of the older street photos are in `~/projects/attilailhan/docs/street-photos.json`; the ones added on 14 December 2026 are in `docs/street-photos.json` here, with a copy of the photo script in `tools/`. Local git repository, no remote.
