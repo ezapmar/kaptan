@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Kaptan haritası</title>
+<meta name="description" content="Attilâ İlhan’ın Kaptan şiirindeki Paris. Adı geçen yerlerin dizeleri, 1950’lerdeki adresleri, bugünkü durumları ve dönem fotoğrafları.">
+<link rel="canonical" href="https://kaptan.ucer.us/">
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<meta name="theme-color" content="#19131b">
+<meta property="og:type" content="website"><meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Kaptan haritası"><meta property="og:description" content="Attilâ İlhan’ın Kaptan şiirindeki Paris. Adı geçen yerlerin dizeleri, 1950’lerdeki adresleri, bugünkü durumları ve dönem fotoğrafları.">
+<meta property="og:url" content="https://kaptan.ucer.us/"><meta property="og:image" content="https://kaptan.ucer.us/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:ital@1&family=Yeseva+One&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#19131b;--city:#231b26;--st:#3a2f3e;--bl:#5d4c62;--su:#0c0f0e;--ink:#f1e9ef;--dim:#b9a9b8;--lila:#cfa9ee;--bakir:#d58a5c;--karanfil:#e8465f;--kart:#2a202d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h1{font-size:clamp(36px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,38px)}h3{font-size:21px}
+p{margin:0}a{color:var(--lila);text-underline-offset:3px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-height:44px}
+:focus-visible{outline:2px solid var(--karanfil);outline-offset:2px}
+#sahne{position:relative;height:min(100svh,940px);min-height:560px;overflow:hidden;background:var(--bg)}
+#harita{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#harita:active{cursor:grabbing}
+#yagmur{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ust{position:absolute;left:max(24px,env(safe-area-inset-left));top:22px;max-width:350px;pointer-events:none;text-shadow:0 0 14px var(--bg),0 0 5px var(--bg)}
+.ust p{color:var(--ink);margin-top:8px}.ust a{pointer-events:auto;display:inline-block;padding:10px 0;font-weight:700}
+#ib{display:none}
+.alt{position:absolute;left:16px;right:16px;bottom:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;pointer-events:none}
+.grup{pointer-events:auto;display:flex;background:var(--kart);border-radius:24px;padding:0 5px}
+.grup button{padding:0 13px;border-radius:22px;color:var(--dim)}
+.grup button[aria-pressed=true]{color:var(--bg);background:var(--lila);font-weight:700;min-height:34px;margin:5px 0}
+.zum{margin-left:auto}.zum button{min-width:44px;font-size:20px;color:var(--ink)}.zum button.kucuk{font-size:16px}
+.isaretler{position:absolute;right:20px;top:20px;display:grid;gap:3px;font-size:15px;color:var(--ink);background:var(--kart);padding:10px 14px;border-radius:12px}
+.isaretler span{display:flex;gap:9px;align-items:center}.isaretler b{font-weight:400}.isaretler svg{width:20px;height:20px;flex:none}
+.m{cursor:pointer;outline:none}.m text{font:500 14.5px "Alegreya Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.m .hale{opacity:.5}.m.on .hale{opacity:1}.m.on .cek{stroke:var(--karanfil);stroke-width:3.5}.m:focus-visible .cek{stroke:var(--karanfil);stroke-width:3.5}
+.m.sonuk{opacity:.16}
+#kart{position:absolute;z-index:3;width:350px;max-height:calc(100% - 24px);overflow:auto;background:var(--kart);border-radius:14px;box-shadow:0 18px 50px #0009;visibility:hidden;opacity:0;transition:opacity .15s}
+#kart.ac{visibility:visible;opacity:1}
+#kart .foto{display:block;width:100%;height:190px;object-fit:cover;filter:sepia(.12);border-radius:14px 14px 0 0}
+#kart .foto.resim{height:auto;filter:none}#kart .foto.sokak{height:250px}.ft{position:relative}.gez{position:absolute;left:8px;bottom:8px;display:flex;align-items:center;background:#19131bd9;border-radius:22px;font-size:14px;font-variant-numeric:tabular-nums}.gez button{width:44px;height:40px;font-size:24px;line-height:1}
+#kart .ic{padding:14px 18px 16px;display:grid;gap:9px}
+#kart .kun,.kun{font-size:13.5px;line-height:1.4;color:var(--dim)}
+#kart .dize{font:italic 19px/1.36 Alegreya,Georgia,serif;color:var(--lila)}
+#kart .blm{color:var(--dim);font-size:14.5px}
+#kart dl,.durak dl{display:grid;grid-template-columns:54px 1fr;gap:4px 8px;margin:0;font-size:16px;line-height:1.4}dt{color:var(--bakir);font-weight:700}dd{margin:0}
+#kapat{position:absolute;right:8px;top:8px;width:44px;height:44px;border-radius:50%;background:#19131bd9;font-size:22px;line-height:1;display:none}
+#kart.sabit #kapat{display:block}
+.band{padding:clamp(40px,5vw,72px) max(5vw,16px)}.band>*{max-width:1240px;margin-inline:auto}
+.duraklar{background:var(--su)}.blk{margin-top:34px}.blk>h3{color:var(--lila);font-size:24px;margin-bottom:14px}
+.izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:26px 34px}
+.durak{display:grid;gap:7px;align-content:start}.durak h3 button{padding:0;text-align:left;font:inherit;min-height:44px}.durak h3 button:hover{color:var(--lila)}
+#masa .giris{margin-top:12px}#masa .bas{color:var(--lila);font-size:24px;margin:34px auto 16px}#masa .izgara{gap:40px 34px}
+.tabak{display:grid;gap:9px;align-content:start}.tabak img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px}.tabak img.serit{aspect-ratio:auto}
+.tabak .dize{font:italic 19px/1.36 Alegreya,Georgia,serif;color:var(--lila)}.tabak ul{margin:0;padding-left:18px;line-height:1.45}.tabak li::marker{color:var(--bakir)}
+.tabak .ust2{margin-top:4px;display:flex;flex-wrap:wrap;gap:0 12px;align-items:baseline}.tabak .ust2 span{color:var(--bakir);font-weight:700}.tabak .yer{justify-self:start;padding:0;color:var(--dim);text-decoration:underline;text-underline-offset:3px}.tabak .yer:hover{color:var(--lila)}#masa .son{margin-top:40px}
+.dip{font-size:13px;font-weight:700;vertical-align:super;line-height:1;padding:8px 6px;margin:-8px 0}.dipnot{margin-top:38px;max-width:820px;display:grid;gap:12px;scroll-margin-top:24px;margin-inline:0}.dipnot h3{font-size:24px;color:var(--lila)}
+#dipnot-otel:focus{outline:none}
+.not{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px 44px;margin-top:20px}
+@media(max-width:720px){
+ #sahne{height:88svh}.ust{left:16px;top:14px;right:16px}.ust p{font-size:15.5px;max-width:300px}.isaretler{display:none;z-index:2;left:16px;right:auto;top:var(--ust,180px)}.isaretler.ac{display:grid}
+ #ib{display:inline-block;pointer-events:auto;margin-left:18px;color:var(--lila);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+ .alt{left:8px;right:8px;bottom:10px;gap:6px}.grup button{padding:0 10px}.zum{margin-left:0}
+ #kart{left:8px!important;right:8px;top:auto!important;bottom:calc(var(--alt,110px) + 8px);width:auto;max-height:max(230px,calc(100% - var(--alt,110px) - var(--ust,180px) - 64px))}#kart .foto{height:150px}#kart .foto.resim{height:210px}#kart .foto.sokak{height:205px}#kapat{display:block}
+}
+@media(prefers-reduced-motion:reduce){#kart{transition:none}}
+</style></head><body>
+<main>
+<section id="sahne" aria-label="Harita">
+<svg id="harita" role="group" aria-label="Şiirdeki yerlerin haritası"><defs>
+<radialGradient id="ha"><stop offset="0" stop-color="#cfa9ee" stop-opacity=".75"/><stop offset=".35" stop-color="#cfa9ee" stop-opacity=".26"/><stop offset="1" stop-color="#cfa9ee" stop-opacity="0"/></radialGradient></defs>
+<g id="dunya"></g><g id="isler"></g></svg>
+<canvas id="yagmur" aria-hidden="true"></canvas>
+<header class="ust"><h1>Kaptan</h1><p>Attilâ İlhan’ın şiirinde adı geçen yerler. Bir noktanın üstüne gel ya da dokun, dizesi ve o yılların fotoğrafı açılsın.</p><a href="#masa">Kaptan’ın masası</a><button id="ib" aria-expanded="false" aria-controls="isaretler">İşaretler</button></header>
+<div class="isaretler" id="isaretler" role="group" aria-label="İşaretler">
+<span><svg viewBox="-10 -10 20 20"><circle r="6" fill="#cfa9ee"/></svg><b id="l1">dolu nokta: bugün de var</b></span>
+<span id="l2"><svg viewBox="-10 -10 20 20"><circle r="5.5" fill="#19131b" stroke="#d58a5c" stroke-width="2"/></svg>boş nokta: artık yok</span>
+<span><svg viewBox="-10 -10 20 20"><circle r="6" fill="#19131b" stroke="#cfa9ee" stroke-width="1.8" stroke-dasharray="3 2.4"/></svg><b id="l3">kesik çizgi: yeri kesin değil</b></span></div>
+<div class="alt">
+<div class="grup" id="gorunum" role="group" aria-label="Görünüm"><button data-g="paris" aria-pressed="true">Paris</button><button data-g="uzak" aria-pressed="false">Uzaklar</button></div>
+<div class="grup" id="bolum" role="group" aria-label="Şiirin bölümü"><button data-b="0" aria-pressed="true">Tümü</button><button data-b="1" aria-pressed="false" aria-label="Bölüm 1">1</button><button data-b="2" aria-pressed="false" aria-label="Bölüm 2">2</button><button data-b="3" aria-pressed="false" aria-label="Bölüm 3">3</button><button data-b="4" aria-pressed="false" aria-label="Bölüm 4">4</button><button data-b="5" aria-pressed="false" aria-label="Bölüm 5">5</button></div>
+<div class="grup zum"><button id="yb" class="kucuk" aria-pressed="false">Yağmur</button><button id="eksi" aria-label="Uzaklaş">&minus;</button><button id="arti" aria-label="Yakınlaş">+</button><button id="sifir" class="kucuk">Sığdır</button></div>
+</div>
+<aside id="kart" aria-live="polite"></aside>
+</section>
+<section class="band" id="masa"><h2>Kaptan’ın masası</h2><p class="giris">Şiirde yenip içilenler. Önce evde yapılabilenlerin tarifleri, sonra şişeden ve paketten çıkanlar. Şair ölçü vermiyor, buradaki ölçüler bugünün yaygın tariflerinden alındı.</p>
+<h3 class="bas">Tezgâhtan</h3><div class="izgara" id="tarif"></div><h3 class="bas">Şişeden ve paketten</h3><div class="izgara" id="sise"></div>
+<p class="kun son">Burada satış ya da tanıtım yok, markalar şiirde geçtikleri için anılıyor. Alkol ve tütün sağlığa zararlıdır, 18 yaşından küçükler için değildir.</p></section>
+<section class="band duraklar"><h2>Duraklar, şiirin sırasıyla</h2><div id="liste"></div></section>
+<section class="band"><h2>Fotoğraflar ve belirsizlikler</h2><div class="not">
+<p>Kartlarda önce sokaktan, sonra havadan çekilmiş fotoğraflar duruyor. Sokak fotoğraflarının çoğu Willem van de Poll’ün, Hollanda Ulusal Arşivi bunları CC0 ile yayımlıyor. Ötekiler Agence Rol, Fortepan ve Wikimedia Commons’tan. Her karenin yılı ve kaynağı altında yazıyor.</p>
+<p>“Temsilî” yazan kareler şiirdeki yerin kendisi değil. O yılların Paris’inden, havası yakın bir yer.</p>
+<p>Havadan kareleri Roger Henrard 1949 ile 1952 arasında çekti. Musée Carnavalet bunları CC0 ile yayımlıyor. Bütün kareler kırpıldı. Utrillo kartında fotoğraf yerine ressamın bir tablosu var, o da temsilî.</p>
+<p>Telifli dönem fotoğrafları siteye konmadı. Künyeleri ve arşiv bağlantıları ilgili durağın altında.</p>
+<p>Şiirdeki Vini-Prix bir market zinciriydi. Hangi şube olduğu bilinmediği için haritada işareti yok. Dupont, Montmartre metrosu, Saint-Michel’deki kahve, Kaptan’ın oteli, Utrillo’nun sokağı, Seine kıyısı ve kitapçılar yorumla yerleştirildi, bu yüzden kesik çizgiyle gösteriliyor. Uzaklar haritasında kesik çizgi başka bir şey anlatıyor. Madagaskar, Dakar ve Asor Adaları’nın yerleri belli, oralara yapılan yolculuklar hayal.</p>
+<p>Sokak ağı ve nehir Paris Belediyesinin bugünkü açık verisinden (ODbL), kıyı çizgileri Natural Earth’ten alındı. 1950’nin sokakları birkaç yerde farklıydı. Durum bilgileri 14 Aralık 2026’da kontrol edildi.</p>
+</div>
+<div class="dipnot" id="dipnot-otel" tabindex="-1"><h3>Dipnot 1: Kaptan’ın oteli</h3>
+<p>“Kaptan” şiiri otelin yerini yalnızca kiliseye göre tarif ediyor. Sokağın adı Sisler Bulvarı’ndaki “La Donna e Mobili” şiirinde geçiyor: “maubeuge sokağında gelip durmuşum”. O şiir 1951 sonunda Paris’e yerleşmeyi anlatıyor. Şairin kitaba eklediği notlara dayanan <a href="https://tutuklunungunlugu.wordpress.com/2013/01/16/attila-ilhanin-parisi/" target="_blank" rel="noopener">bir inceleme</a> şiiri otobiyografik sayıyor ve iki dizeyi aynı otele bağlıyor. Sokak Gare du Nord’un yanından geçiyor.</p>
+<p>İlhan’ın başka şiirlerinde başka Paris otelleri de var. Birinde Gare de l’Est’te yoksul bir otelde kalıyor. Hotel Sénégal, <a href="https://www.ateslekarsilikveren.com/2015/02/2-mba.html" target="_blank" rel="noopener">“M’ba”</a> şiirinde Afrikalı bir eylemcinin oteli. Hotel Marbeuf, <a href="https://www.ateslekarsilikveren.com/2015/03/ortadogudan-gece-telgraflar-1.html" target="_blank" rel="noopener">“Ortadoğu’dan Gece Telgrafları”</a>nda Ebû Şükr adlı karakterle birlikte anılıyor. Şairin bu ikisinde kaldığını gösteren bir kaynak bulunamadı.</p></div></section>
+</main>
+<script>
+{
+/*DATA*/
+/*SOKAK*/
+const G=/*GEO*/;
+const $=s=>document.querySelector(s),sv=$('#harita'),dn=$('#dunya'),is=$('#isler'),kart=$('#kart'),sahne=$('#sahne');
+const K=7650,C=Math.cos(48.86*Math.PI/180),BOL=['','Birinci','İkinci','Üçüncü','Dördüncü','Beşinci'];
+for(const d of D){d.x=(d.p[0]-2.222)*C*K;d.y=(48.906-d.p[1])*K}
+for(const d of U){d.x=(d.p[0]+34)*9.2;d.y=(58-d.p[1])*10.5}
+const PA={x:(2.35+34)*9.2,y:(58-48.86)*10.5},ub=i=>U.find(d=>d.id==i);
+const yol=a=>'M'+a.map(d=>d.x.toFixed(1)+','+d.y.toFixed(1)).join('L');
+const cizim={
+paris:()=>`<path d="${G.arr}" fill="var(--city)" stroke="var(--city)" stroke-width="2"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${G.small}" stroke="var(--st)" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="${G.big}" stroke="var(--bl)" stroke-width="1.7" vector-effect="non-scaling-stroke"/></g><path d="${G.eau}" fill="var(--su)" stroke="#57504f" stroke-width=".9" vector-effect="non-scaling-stroke"/><path id="cadde" fill="none" stroke="var(--karanfil)" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path id="rota" fill="none" stroke="var(--lila)" stroke-opacity=".42" stroke-width="1.2" stroke-dasharray="2 6" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`,
+uzak:()=>`<rect x="-900" y="-700" width="2800" height="2400" fill="var(--su)"/><path d="${G.land}" fill="#2e2432" stroke="#6b586f" vector-effect="non-scaling-stroke"/><g fill="none" stroke-linecap="round" stroke-width="2"><path d="${yol([PA,ub('poitiers'),ub('bordeaux')])}" stroke="var(--bakir)" stroke-dasharray="7 6" vector-effect="non-scaling-stroke"/><path d="${yol([ub('marsilya'),ub('cenova')])}" stroke="var(--karanfil)" stroke-dasharray="7 6" vector-effect="non-scaling-stroke"/><path d="M${ub('dakar').x},${ub('dakar').y}Q70,330 ${ub('asor').x},${ub('asor').y}" stroke="var(--lila)" stroke-opacity=".5" stroke-dasharray="2 8" vector-effect="non-scaling-stroke"/></g><circle cx="${PA.x}" cy="${PA.y}" r="1.6" fill="var(--ink)"/>`};
+let gor='paris',bol=0,z=1,tx=0,ty=0,acik=null,sabit=false,zam=0;
+const L=()=>gor=='paris'?D:U,boy=()=>[sv.clientWidth,sv.clientHeight];
+const secili=d=>!bol||d.b==bol;
+function isaret(d){
+ const s=d.s||(d.t=='hayal'?'belirsiz':'acik'),o=d.ol||s=='belirsiz';
+ return `<g class="m" data-id="${d.id}" tabindex="0" role="button" aria-label="${d.n}, ${BOL[d.b]} bölüm"><circle r="22" fill="transparent"/>${s!='yok'?'<circle class="hale" r="24" fill="url(#ha)"/>':''}<circle class="cek" r="${s=='acik'&&!o?6.5:7}" fill="${s=='acik'&&!o?'var(--lila)':'var(--bg)'}" stroke="${s=='yok'?'var(--bakir)':'var(--lila)'}" stroke-width="2.2" ${o?'stroke-dasharray="3.4 2.6"':''}/><text y="5" x="13">${d.n}</text></g>`}
+function kur(){const u=gor=='uzak';$('#l1').textContent=u?'dolu nokta: hatıra ya da uğrak':'dolu nokta: bugün de var';$('#l2').style.display=u?'none':'';$('#l3').textContent=u?'kesik çizgi: yalnızca hayal':'kesik çizgi: yeri kesin değil';dn.innerHTML=cizim[gor]();is.innerHTML=L().map(isaret).join('');for(const g of is.children){g.d=L().find(d=>d.id==g.dataset.id);g.t=g.lastChild;g.w=g.t.getComputedTextLength()||90}sus();sigdir()}
+function sus(){for(const g of is.children)g.classList.toggle('sonuk',!secili(g.d));const r=$('#rota');if(r)r.setAttribute('d',yol(D.filter(secili)))}
+function ciz(){
+ dn.setAttribute('transform',`translate(${tx} ${ty}) scale(${z})`);
+ const [w,h]=boy(),ms=[...is.children],sr=sahne.getBoundingClientRect(),dolu=[...document.querySelectorAll('.ust h1,.ust p,.ust a,.ust button,.isaretler,.alt .grup')].map(e=>{const q=e.getBoundingClientRect();return [q.left-sr.left,q.top-sr.top,q.right-sr.left,q.bottom-sr.top]});
+ for(const g of ms){g.sx=g.d.x*z+tx;g.sy=g.d.y*z+ty}
+ // Billancourt şehrin dışında; uzaktan bakınca kenarda görünsün
+ for(const g of ms)if(g.d.id=='renault'&&z<4){g.sx=Math.max(26,Math.min(w-26,g.sx));g.sy=Math.max(150,Math.min(h-(w>720?92:130),g.sy))}
+ // yakın düşen işaretler birbirini örtmesin
+ for(let k=0;k<12;k++)for(const a of ms)for(const b of ms){if(a===b)continue;let x=b.sx-a.sx,y=b.sy-a.sy,u=Math.hypot(x,y);if(u<21){if(u<.1){x=1;y=.4;u=1}const q=(21-u)/2;a.sx-=x/u*q;a.sy-=y/u*q;b.sx+=x/u*q;b.sy+=y/u*q}}
+ for(const g of ms){g.setAttribute('transform',`translate(${g.sx.toFixed(1)} ${g.sy.toFixed(1)})`);dolu.push([g.sx-10,g.sy-10,g.sx+10,g.sy+10,g])}
+ for(const g of ms.sort((a,b)=>secili(b.d)-secili(a.d))){let ok=false;
+  if(secili(g.d)&&g.sx>0&&g.sx<w&&g.sy>0&&g.sy<h)for(const [x,y] of [[13,5],[-13-g.w,5],[-g.w/2,-14],[-g.w/2,25]]){const r=[g.sx+x-2,g.sy+y-13,g.sx+x+g.w+2,g.sy+y+5];
+   if(r[0]>4&&r[2]<w-4&&!dolu.some(q=>q[4]!==g&&r[0]<q[2]&&r[2]>q[0]&&r[1]<q[3]&&r[3]>q[1])){g.t.setAttribute('x',x);g.t.setAttribute('y',y);dolu.push(r);ok=true;break}}
+  g.t.style.display=ok?'':'none'}
+}
+function sinir(){const [w,h]=boy(),e=gor=='paris'?[0,0,1000,715]:[-20,-10,860,860];z=Math.max(.3,Math.min(gor=='paris'?14:9,z));tx=Math.min(w*.6-e[0]*z,Math.max(w*.4-e[2]*z,tx));ty=Math.min(h*.6-e[1]*z,Math.max(h*.4-e[3]*z,ty))}
+function cerceve(a,b,c,d,sol,ust,sag,alt){const [w,h]=boy();z=Math.min((w-sol-sag)/(c-a),(h-ust-alt)/(d-b));tx=sol+(w-sol-sag-(c-a)*z)/2-a*z;ty=ust+(h-ust-alt-(d-b)*z)/2-b*z;ciz()}
+const olc=()=>{const s=sahne.getBoundingClientRect(),u=$('.ust').getBoundingClientRect().bottom-s.top,a=s.bottom-$('.alt').getBoundingClientRect().top;sahne.style.setProperty('--ust',u+'px');sahne.style.setProperty('--alt',a+'px');return [u,a]};
+function sigdir(){const [us,al]=olc(),a=L().filter(d=>secili(d)&&(d.id!='renault'||bol==3)),n=innerWidth<=720;if(!a.length)return ciz();
+ let x=a.map(d=>d.x),y=a.map(d=>d.y),m=gor=='paris'?45:14;cerceve(Math.min(...x)-m,Math.min(...y)-m*.6,Math.max(...x)+m,Math.max(...y)+m*.6,n?24:70,n?us+16:gor=='paris'&&!bol?60:120,n?24:70,n?al+16:80)}
+function yakin(f,cx,cy){const [w,h]=boy();cx??=w/2;cy??=h/2;const o=z;z*=f;z=Math.max(.3,Math.min(gor=='paris'?14:9,z));tx=cx-(cx-tx)*z/o;ty=cy-(cy-ty)*z/o;sinir();kapa();ciz()}
+const bag=l=>(l||[]).map(a=>`<p class="kun">${a[0]}. <a href="${a[2]}" target="_blank" rel="noopener">${a[1]}</a></p>`).join('');
+const kareler=d=>[...(d.sokak||[]).map(a=>({f:'sokak-'+a[0],c:'foto sokak',a:a[1].replace(/<[^>]+>/g,''),k:`<p class="kun">${a[1]} ${a[2]} <a href="${a[3]}" target="_blank" rel="noopener">Kaynak</a></p>`})),...(d.f?[{f:d.f[0],c:'foto',a:d.f[4],k:arsiv(d)}]:d.r?[{f:d.r[0],c:'foto resim',a:d.r[1],k:arsiv(d)}]:[])];
+const foto=d=>kareler(d).map(k=>k.k).join('');
+const arsiv=d=>d.f?`<p class="kun">${d.f[4]} ${H}, ${d.f[1]}, CC0. <a href="${PM+d.f[3]}" target="_blank" rel="noopener">${d.f[2]}</a></p>`:d.r?`<p class="kun"><b>${d.r[2]}</b></p><p class="kun">${d.r[3]} <a href="${d.r[4]}" target="_blank" rel="noopener">${d.r[5]}</a></p>`:'';
+const bilgi=d=>`<dl><dt>${d.g?'O gün':'Yer'}</dt><dd>${d.o}</dd>${d.g?`<dt>Bugün</dt><dd>${d.g}</dd>`:''}</dl>`;
+function ac(g,s){clearTimeout(zam);const d=g.d;if(acik&&acik!==g)acik.classList.remove('on');acik=g;sabit=s;g.classList.add('on');
+ const cd=$('#cadde');if(cd)cd.setAttribute('d',G.hl[d.id]||'');
+ const ks=kareler(d);kart.innerHTML=`${ks.length?`<div class="ft"><img class="${ks[0].c}" src="foto/${ks[0].f}.jpg" alt="${ks[0].a}">${ks.length>1?`<div class="gez"><button data-y="-1" aria-label="Önceki fotoğraf">‹</button><span aria-live="polite">1/${ks.length}</span><button data-y="1" aria-label="Sonraki fotoğraf">›</button></div>`:''}</div>`:''}<button id="kapat" aria-label="Kartı kapat">×</button><div class="ic"><div><h3>${d.n}</h3><p class="blm">${BOL[d.b]} bölüm</p></div><p class="dize">${d.v.join('<br>')}</p>${bilgi(d)}<div id="kunye">${ks[0]?.k||''}</div>${!ks.length&&gor=='paris'?'<p class="kun">Serbest kullanıma açık dönem fotoğrafı bulunamadı.</p>':''}${bag(d.l)}</div>`;
+ kart.classList.toggle('sabit',s);$('#kapat').onclick=()=>{const q=acik;kapa();q?.focus()};
+ let no=0;const gez=kart.querySelector('.gez');if(gez)gez.onclick=e=>{const b=e.target.closest('button');if(!b)return;sabit=true;kart.classList.add('sabit');no=(no+ +b.dataset.y+ks.length)%ks.length;const k=ks[no],im=kart.querySelector('.foto');im.className=k.c;im.src=`foto/${k.f}.jpg`;im.alt=k.a;$('#kunye').innerHTML=k.k;gez.children[1].textContent=`${no+1}/${ks.length}`;otur(g)};
+ otur(g);kart.scrollTop=0;kart.classList.add('ac')}
+function otur(g){kart.style.maxHeight='';if(innerWidth>720){const [w,h]=boy(),al=$('.alt').offsetHeight+28;kart.style.maxHeight=h-al-12+'px';const kh=kart.offsetHeight;let x=g.sx+26;if(x+350>w-12)x=g.sx-376;x=Math.max(12,Math.min(w-362,x));kart.style.left=x+'px';kart.style.top=Math.max(12,Math.min(h-kh-al,g.sy-kh/2))+'px'}}
+function kapa(){clearTimeout(zam);if(!acik)return;acik.classList.remove('on');acik=null;sabit=false;kart.classList.remove('ac','sabit');$('#cadde')?.setAttribute('d','')}
+const gec=()=>{clearTimeout(zam);if(!sabit)zam=setTimeout(kapa,320)};
+// dokunma alanları çakışır; üstte duran değil, imlece en yakın işaret seçilir
+const enYakin=e=>{const o=e.target.closest('.m');if(!o||e.target.tagName=='text')return o;const p=nok(e);let b=o,u=23;for(const g of is.children){const k=Math.hypot(g.sx-p[0],g.sy-p[1]);if(k<u&&!g.classList.contains('sonuk')){u=k;b=g}}return b};
+for(const t of ['pointerover','pointermove'])is.addEventListener(t,e=>{if(e.pointerType!='mouse'||sabit||par.size)return;const g=enYakin(e);if(g&&!g.classList.contains('sonuk')){clearTimeout(zam);if(g!==acik)ac(g,false)}});
+is.addEventListener('pointerout',e=>{if(e.pointerType=='mouse')gec()});
+kart.onpointerenter=()=>clearTimeout(zam);kart.onpointerleave=e=>{if(e.pointerType=='mouse')gec()};
+is.addEventListener('keydown',e=>{const g=e.target.closest('.m');if(g&&(e.key=='Enter'||e.key==' ')){e.preventDefault();ac(g,true)}});
+is.addEventListener('focusin',e=>{const g=e.target.closest('.m');if(g?.matches(':focus-visible')&&acik!==g)ac(g,false)});
+addEventListener('keydown',e=>{if(e.key=='Escape')kapa()});
+// sürükleme ve iki parmakla yakınlaştırma
+const par=new Map();let yuru=0,hedef=null;
+const nok=e=>{const r=sv.getBoundingClientRect();return [e.clientX-r.left,e.clientY-r.top]};
+sv.addEventListener('pointerdown',e=>{if(e.button)return;par.set(e.pointerId,nok(e));if(par.size==1){yuru=0;hedef=enYakin(e)}else yuru=99});
+addEventListener('pointermove',e=>{if(!par.has(e.pointerId))return;const n=nok(e),o=par.get(e.pointerId),q=[...par].find(a=>a[0]!=e.pointerId)?.[1];
+ if(q){const a=Math.hypot(o[0]-q[0],o[1]-q[1]),b=Math.hypot(n[0]-q[0],n[1]-q[1]);par.set(e.pointerId,n);if(a>8)yakin(b/a,(n[0]+q[0])/2,(n[1]+q[1])/2);return}
+ yuru+=Math.hypot(n[0]-o[0],n[1]-o[1]);if(yuru<6)return;par.set(e.pointerId,n);tx+=n[0]-o[0];ty+=n[1]-o[1];sinir();if(acik)kapa();ciz()});
+const birak=e=>{if(!par.delete(e.pointerId)||par.size||e.type!='pointerup'||yuru>=6)return;hedef&&!hedef.classList.contains('sonuk')?ac(hedef,true):kapa()};
+addEventListener('pointerup',birak);addEventListener('pointercancel',birak);
+sv.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();yakin(Math.exp(-e.deltaY*.008),...nok(e))},{passive:false});
+sv.addEventListener('dblclick',e=>{if(!e.target.closest('.m'))yakin(1.8,...nok(e))});
+$('#arti').onclick=()=>yakin(1.5);$('#eksi').onclick=()=>yakin(1/1.5);$('#sifir').onclick=()=>{kapa();sigdir()};
+const bas=(k,b)=>{for(const x of $(k).children)x.setAttribute('aria-pressed',x==b)};
+$('#bolum').onclick=e=>{const b=e.target.closest('button');if(!b)return;kapa();bol=+b.dataset.b;bas('#bolum',b);sus();sigdir()};
+function gorunum(g){if(g==gor)return;kapa();gor=g;bas('#gorunum',$(`[data-g=${g}]`));kur()}
+$('#gorunum').onclick=e=>{const b=e.target.closest('button');if(b)gorunum(b.dataset.g)};
+$('#ib').onclick=()=>{const a=$('#isaretler').classList.toggle('ac');$('#ib').setAttribute('aria-expanded',a);ciz()};
+// duraklar
+$('#liste').innerHTML=[1,2,3,4,5].map(b=>`<div class="blk"><h3>${BOL[b]} bölüm</h3><div class="izgara">${[...D,...U].filter(d=>d.b==b).sort((x,y)=>SIRA.indexOf(x.id)-SIRA.indexOf(y.id)).map(d=>`<article class="durak"><h3><button data-git="${d.id}" aria-label="${d.n}, haritada göster">${d.n}</button></h3>${bilgi(d)}${foto(d)}${bag(d.l)}</article>`).join('')}</div></div>`).join('');
+const tabak=d=>`<article class="tabak">${d.f?`<img loading="lazy" class="${d.f[5]?'serit':''}" src="foto/masa-${d.f[0]}.jpg" alt="${d.f[1]}"><p class="kun">${d.f[2]} ${d.f[3]} <a href="${WC+d.f[4]}" target="_blank" rel="noopener">Kaynak</a></p>`:''}<div class="ust2"><h3>${d.n}</h3>${d.k?`<span>${d.k}</span>`:''}</div><p class="dize">${d.v}</p>${d.m?`<ul>${d.m.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}<p>${d.a}</p>${d.y?`<button class="yer" data-git="${d.y[0]}">Haritada: ${d.y[1]}</button>`:''}</article>`;
+$('#tarif').innerHTML=MASA.map(tabak).join('');$('#sise').innerHTML=SISE.map(tabak).join('');
+$('#masa').onclick=$('#liste').onclick=e=>{const i=e.target.closest('[data-git]')?.dataset.git;if(!i)return;gorunum(D.some(d=>d.id==i)?'paris':'uzak');kapa();bol=0;bas('#bolum',$('[data-b="0"]'));sus();const d=L().find(d=>d.id==i),[w,h]=boy();z=gor=='paris'?5:3;tx=w/2-d.x*z;ty=(innerWidth>720?h/2:olc()[0]+26)-d.y*z;ciz();sahne.scrollIntoView();ac(is.querySelector(`[data-id="${i}"]`),true)};
+document.addEventListener('click',e=>{if(!e.target.closest('.dip'))return;e.preventDefault();const n=$('#dipnot-otel');kapa();n.scrollIntoView();n.focus({preventScroll:true})});
+// yağmur
+const cv=$('#yagmur'),c=cv.getContext('2d'),az=matchMedia('(prefers-reduced-motion:reduce)');let yag=!az.matches,son=0,gorunur=true,dam=[];
+function yagBoy(){cv.width=cv.clientWidth;cv.height=cv.clientHeight;dam=Array.from({length:Math.min(110,cv.width/9|0)},()=>[Math.random()*cv.width,Math.random()*cv.height,9+Math.random()*15,.5+Math.random()*.8])}
+let donus=0;function dus(t){donus=0;if(!yag||!gorunur){c.clearRect(0,0,cv.width,cv.height);return}donus=requestAnimationFrame(dus);if(t-son<32)return;const dt=Math.min(60,t-son)/1000;son=t;c.clearRect(0,0,cv.width,cv.height);c.strokeStyle='rgba(225,208,228,.36)';c.lineWidth=1;c.beginPath();
+ for(const d of dam){d[1]+=520*d[3]*dt;d[0]-=70*d[3]*dt;if(d[1]>cv.height){d[1]=-20;d[0]=Math.random()*(cv.width+80)}c.moveTo(d[0],d[1]);c.lineTo(d[0]+d[2]*.135,d[1]-d[2])}c.stroke()}
+const yagAc=()=>{$('#yb').setAttribute('aria-pressed',yag);if(!donus)donus=requestAnimationFrame(dus)};
+$('#yb').onclick=()=>{yag=!yag;yagAc()};
+const io=new IntersectionObserver(a=>{gorunur=a[0].isIntersecting;yagAc()});io.observe(sahne);
+let eb=0;const ro=new ResizeObserver(()=>{yagBoy();const w=sv.clientWidth;if(w!=eb){eb=w;kapa();sigdir()}else ciz()});
+kur();yagAc();ro.observe(sahne);document.fonts?.ready.then(()=>{for(const g of is.children){g.t.style.display='';g.w=g.t.getComputedTextLength()||g.w}ciz()});
+}
+</script><!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "625fa8a5b84945e3971fafddf4420b70"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
