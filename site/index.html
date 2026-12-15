@@ -26,7 +26,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 #harita:active{cursor:grabbing}
 #yagmur{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .ust{position:absolute;left:max(24px,env(safe-area-inset-left));top:22px;max-width:350px;pointer-events:none;text-shadow:0 0 14px var(--bg),0 0 5px var(--bg)}
-.ust p{color:var(--ink);margin-top:8px}.ust a{pointer-events:auto;display:inline-block;padding:10px 0;font-weight:700}
+.ust p{color:var(--ink);margin-top:8px}.ust a{pointer-events:auto;display:inline-block;padding:10px 0;font-weight:700}.ust a+a{margin-left:18px}#dinle .giris{margin-top:12px}#dinle iframe{display:block;width:100%;max-width:680px;height:152px;border:0;border-radius:12px;margin-top:24px}
 #ib{display:none}
 .alt{position:absolute;left:16px;right:16px;bottom:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;pointer-events:none}
 .grup{pointer-events:auto;display:flex;background:var(--kart);border-radius:24px;padding:0 5px}
@@ -74,7 +74,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 <radialGradient id="ha"><stop offset="0" stop-color="#cfa9ee" stop-opacity=".75"/><stop offset=".35" stop-color="#cfa9ee" stop-opacity=".26"/><stop offset="1" stop-color="#cfa9ee" stop-opacity="0"/></radialGradient></defs>
 <g id="dunya"></g><g id="isler"></g></svg>
 <canvas id="yagmur" aria-hidden="true"></canvas>
-<header class="ust"><h1>Kaptan</h1><p>Attilâ İlhan’ın şiirinde adı geçen yerler. Bir noktanın üstüne gel ya da dokun, dizesi ve o yılların fotoğrafı açılsın.</p><a href="#masa">Kaptan’ın masası</a><button id="ib" aria-expanded="false" aria-controls="isaretler">İşaretler</button></header>
+<header class="ust"><h1>Kaptan</h1><p>Attilâ İlhan’ın şiirinde adı geçen yerler. Bir noktanın üstüne gel ya da dokun, dizesi ve o yılların fotoğrafı açılsın.</p><a href="#dinle">Şairin sesinden</a><a href="#masa">Kaptan’ın masası</a><button id="ib" aria-expanded="false" aria-controls="isaretler">İşaretler</button></header>
 <div class="isaretler" id="isaretler" role="group" aria-label="İşaretler">
 <span><svg viewBox="-10 -10 20 20"><circle r="6" fill="#cfa9ee"/></svg><b id="l1">dolu nokta: bugün de var</b></span>
 <span id="l2"><svg viewBox="-10 -10 20 20"><circle r="5.5" fill="#19131b" stroke="#d58a5c" stroke-width="2"/></svg>boş nokta: artık yok</span>
@@ -86,6 +86,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;min-he
 </div>
 <aside id="kart" aria-live="polite"></aside>
 </section>
+<section class="band" id="dinle"><h2>Şairin sesinden</h2><p class="giris">Attilâ İlhan, şiirin ilk bölümünü kendi sesiyle okuyor. Kayıt 2006’da yayımlanan <i>An Gelir</i> albümünden. Tarayıcısında Spotify’a giriş yapmış olan kaydın tamamını, giriş yapmamış olan ilk 30 saniyesini dinler.</p><div><iframe src="https://open.spotify.com/embed/track/4RTVlegQHGXkLfrSD64dY7" title="Spotify: Attilâ İlhan, Kaptan 1" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div></section>
 <section class="band" id="masa"><h2>Kaptan’ın masası</h2><p class="giris">Şiirde yenip içilenler. Önce evde yapılabilenlerin tarifleri, sonra şişeden ve paketten çıkanlar. Şair ölçü vermiyor, buradaki ölçüler bugünün yaygın tariflerinden alındı.</p>
 <h3 class="bas">Tezgâhtan</h3><div class="izgara" id="tarif"></div><h3 class="bas">Şişeden ve paketten</h3><div class="izgara" id="sise"></div>
 <p class="kun son">Burada satış ya da tanıtım yok, markalar şiirde geçtikleri için anılıyor. Alkol ve tütün sağlığa zararlıdır, 18 yaşından küçükler için değildir.</p></section>
