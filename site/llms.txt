@@ -1,0 +1,78 @@
+# Kaptan haritası: Attilâ İlhan’ın şiirindeki Paris
+
+> Attilâ İlhan’ın Kaptan şiirindeki Paris. Adı geçen yerlerin dizeleri, 1950’lerdeki adresleri, bugünkü durumları ve dönem fotoğrafları.
+
+Tek sayfalık, Türkçe, etkileşimli bir harita: https://kaptan.ucer.us/
+34 durak var. Her durak için ad, koordinat (enlem, boylam), durum, o günkü ve bugünkü hâli aşağıda.
+Şiirler telif altında olduğu için dizeler bu dosyada yok. Sayfada her yer için bir iki dize gösteriliyor.
+Durum bilgileri ve fotoğraf kaynakları sayfanın “Fotoğraflar ve belirsizlikler” bölümünde açıklanıyor.
+
+## Birinci bölüm
+
+- **Poitiers** (46.58, 0.34; hatıra ya da uğrak). Yer: Paris ile Bordeaux arasındaki hattın üstünde.
+- **Au Vieux Châtelet** (48.857614, 2.346758; bugün de var). O gün: 1 place du Châtelet. Bugünkü tentesinde 1890 yazıyor, ama kahvenin 1950’deki hâlini gösteren bağımsız bir belge bulunamadı. Bugün: Aynı adreste açık. İşletme 6 Aralık 2026’da 31 Aralık yılbaşı menüsünü duyurdu, resmî şirket kaydı da faal (16 Aralık 2026’da kontrol edildi).
+- **Montmartre metrosu** (48.8715, 2.3431; bugün de var, konum yaklaşık). O gün: Bulvardaki “Rue Montmartre” istasyonu. Duvar çinilerinde yalnızca “Montmartre” yazardı. Şiirin bu istasyonu kastettiği bir varsayım. Bugün: Açık. 1998’den beri adı Grands Boulevards.
+- **Rue La Fayette** (48.8773, 2.3478; bugün de var). O gün: Opéra’nın arkasından kuzeydoğuya uzanan uzun cadde. Bugün: Cadde yerinde. Şiir kapı numarası vermediği için işaret caddenin ortasında.
+
+## İkinci bölüm
+
+- **Luxembourg Garı** (48.8462, 2.3402; bugün de var). O gün: Sceaux hattının son durağı. Trenler burada bitiyordu. Bugün: 1977’den beri RER B istasyonu. Çiçekçinin kaydı bulunamadı.
+- **Salamanca** (40.97, -5.66; hatıra ya da uğrak). Yer: Pablo’nun babasını bıraktığı şehir.
+- **Saint-Michel** (48.8532, 2.344; bugün de var, konum yaklaşık). O gün: Quartier Latin’in öğrenci kahveleri. Şiir kahvenin adını söylemiyor, işaret meydana kondu. Bugün: Meydan ve bulvar yerinde.
+- **Avenue de Wagram** (48.8775, 2.2987; bugün de var). O gün: Étoile’den Place des Ternes üzerinden Place de Wagram’a uzanan geniş cadde. Bugün: Cadde yerinde.
+- **Châtelet metrosu** (48.8584, 2.3474; bugün de var). O gün: Meydanın altındaki aktarma istasyonu. Bugün: Açık.
+- **Saint-Jacques Kulesi** (48.858, 2.349; bugün de var). O gün: Yıkılmış bir kiliseden kalan gotik çan kulesi. Bugün: Yerinde.
+- **Café de l’Écluse** (48.853984, 2.343528; artık yok). O gün: 15 quai des Grands-Augustins. Mavnacıların kahvesiydi, Şubat 1951’de kabare oldu. Bugün: Kabare 1975’te kapandı, yerinde 1978’den 2017’ye kadar bir şarap barı vardı. Bugün aynı adreste Wine O’Clock adlı şarap ve tapas barı var.
+- **Dupont** (48.850414, 2.342933; artık yok, konum yaklaşık). O gün: Dupont bir kahve zinciriydi. En yakın aday 25 boulevard Saint-Michel’deki Dupont-Latin, eski adıyla Soufflet. Avenue de Wagram’da da bir şubesi vardı. Bugün: Zincir artık yok. En yakın aday olan 25 boulevard Saint-Michel’de bugün Kilo Shop adlı ikinci el giyim mağazası var.
+- **Utrillo’nun bir sokağı** (48.8882, 2.3397; yeri kesin değil, konum yaklaşık). O gün: Maurice Utrillo’nun resimlerindeki Montmartre sokaklarından biri. Şiir hangisi olduğunu söylemiyor. Bugün: İşaret simgesel olarak Montmartre tepesine kondu.
+
+## Üçüncü bölüm
+
+- **Faubourg Saint-Denis** (48.8732, 2.3545; bugün de var). O gün: Bulvardan kuzeye çıkan halk caddesi. Bugün: Cadde yerinde.
+- **Julien** (48.87054, 2.35319; bugün de var). O gün: 16 rue du Faubourg Saint-Denis. 1938’den beri bu adı taşıyordu. Bugün: Açık. 2018’den beri Bouillon Julien.
+- **Tout-Va-Bien** (48.869308, 2.35355; artık yok). O gün: 15 boulevard Saint-Denis. Adres 1938 tarihli bir gazete ilanına ve kahvenin pirinç jetonlarına dayanıyor. Bugün: Kahve yok. Yerinde Monoprix var, şube adı hâlâ “Tout Va Bien”.
+- **Place de la Concorde** (48.8656, 2.3212; bugün de var). O gün: İki anıtsal çeşmesiyle şehrin en büyük meydanı. Bugün: Yerinde.
+- **Bordeaux** (44.84, -0.58; hatıra ya da uğrak). Yer: Kadının trenle uğurlandığı şehir. Trenler o yıllarda Austerlitz’ten kalkıyordu.
+- **Saint-Vincent-de-Paul** (48.8789, 2.3518; bugün de var). O gün: Place Franz-Liszt’teki çift kuleli kilise. Kaptan’ın otelinin arkasında kalıyor. Bugün: Yerinde.
+- **Kaptan’ın oteli** (48.880116, 2.350983; yeri kesin değil, konum yaklaşık). O gün: Rue de Maubeuge üzerinde bir otel. Sokağın adı şairin başka bir şiirinde geçiyor, otelin adı ve kapı numarası bilinmiyor.1 Bugün: Sokak yerinde. İşaret, sokağın kiliseye en yakın noktasında.
+- **Renault, Billancourt** (48.8236, 2.233; artık yok). O gün: Seguin Adası’ndaki fabrika. 12 Şubat 1952 grevinin ertesi günü işçiler toplu hâlde işten atıldı. Dizenin bu olayı anlattığı bir varsayım. Bugün: Son otomobil 27 Mart 1992’de banttan indi. Fabrika sonra yıkıldı. Adada bugün 2017’de açılan La Seine Musicale konser salonu var.
+- **Üçüncü paralel, Madagaskar** (-19, 46.8; yalnızca hayal). Yer: Hayal edilen batışın yeri. Ada gerçekte yaklaşık on ikinci paralelin güneyinde kalıyor.
+
+## Dördüncü bölüm
+
+- **Cenova** (44.41, 8.93; hatıra ya da uğrak). Yer: Vapurun vardığı liman.
+- **Marivaux sineması** (48.871323, 2.337219; artık yok). O gün: 15 boulevard des Italiens. 1919’da açıldı, 1954 yazında yenilendi. Bugün: Sinema kapandı. Kapanış yılı bazı kaynaklarda 1986, bazılarında 1992. Aynı adreste bugün Le Gramont adlı restoran var.
+- **Austerlitz Garı** (48.8422, 2.3652; bugün de var). O gün: Bordeaux trenlerinin kalktığı gar. Bugün: Açık. Bordeaux trenleri 1990’da Montparnasse’a taşındı. Gar 2027’ye kadar sürecek bir yenilemeden geçiyor.
+- **La Samaritaine** (48.859, 2.3425; bugün de var). O gün: Pont-Neuf’ün başındaki büyük mağaza. Bugün: 2005’te kapandı, 23 Haziran 2021’de yeniden açıldı.
+- **Seine kıyısı** (48.8575, 2.3404; bugün de var, konum yaklaşık). O gün: Şiir kıyının neresi olduğunu söylemiyor. İşaret Vert-Galant burnuna kondu. Bugün: Kıyı yerinde.
+- **Marsilya** (43.3, 5.37; hatıra ya da uğrak). Yer: Vapurun ertesi gün beşte kalkacağı liman.
+
+## Beşinci bölüm
+
+- **Dakar** (14.69, -17.45; yalnızca hayal). Yer: Yalnızca hayali kurulan bir yolculuk.
+- **Asor Adaları** (37.74, -25.67; yalnızca hayal). Yer: Aynı hayalî şilebin uğradığı adalar.
+- **Seine kitapçıları** (48.8571, 2.3378; bugün de var, konum yaklaşık). O gün: Rıhtım duvarlarına asılı yeşil kutular. İşaret sol yakada, quai de Conti’de. Bugün: Kitapçılar hâlâ rıhtımda.
+- **Sacré-Cœur** (48.8867, 2.3431; bugün de var). O gün: Montmartre tepesindeki beyaz bazilika. Bugün: Yerinde.
+- **Eiffel Kulesi** (48.8583, 2.2945; bugün de var). O gün: Rue Saint-Dominique’in batı ucuna birkaç dakika uzaklıkta. Bugün: Yerinde.
+- **Rue Saint-Dominique** (48.8596, 2.304; bugün de var). O gün: Eiffel’in ayağından Invalides’e giden sokak. Bugün: Yerinde.
+
+## Kaptan’ın masası
+
+“Kaptan” şiirinde yenip içilenler; tarifler ve notlar sayfada.
+
+- Viyana kahvesi (Au Vieux Châtelet)
+- Sıcak rom (Au Vieux Châtelet)
+- Krapfen (Au Vieux Châtelet)
+- Grog (Montmartre metrosu civarı)
+- Beş franklık çorba (Julien)
+- Martini-cin (Marsilya)
+- Armagnac (Bordeaux)
+- Bir duble bira (Austerlitz Garı)
+- Quantro
+- Rom Negrita
+- Üç litre şarap
+- Mavi Gauloise (Seine kıyısı)
+
+## İlgili
+
+- [Attilâ İlhan’ın Paris’i: bütün şiirlerdeki yerler](https://attilailhan.ucer.us/)

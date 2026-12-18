@@ -3,7 +3,8 @@
 Interactive map of the places named in Attilâ İlhan's poem "Kaptan". One static page, no framework.
 
 - `src/data.js`: venues, verses, photo credits and links. `src/tpl.html`: page. `src/geo.json`: map geometry.
-- `python3 build.py` writes `site/index.html`.
+- `python3 build.py` writes `site/index.html`, and through `tools/seo.py` the crawler files: `site/llms.txt`, `site/sitemap.xml`, `site/robots.txt`. Needs `node`.
+- `tools/seo.py` (same file in both poem-map repos) also puts the venue list into the page as static HTML and adds JSON-LD, because LLM crawlers do not run the page script. The script overwrites that static list on load. `llms.txt` and JSON-LD carry no verse.
 - `npx wrangler deploy` publishes `site/` to the `kaptan` Worker at kaptan.ucer.us.
 
 Photographs: Roger Henrard, Musée Carnavalet, CC0. Utrillo card: "Rue du Mont-Cenis" (1910-1912), public domain, illustrative only. Streets and river: Ville de Paris open data (ODbL).
