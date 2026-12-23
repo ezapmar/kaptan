@@ -50,14 +50,6 @@ const SOKAK={
    "https://commons.wikimedia.org/wiki/File:Man_bespeelt_een_snaarinstrument_aan_dek_van_het_schip_Siegfried_%26_Erik_te_Parij,_Bestanddeelnr_252-9425.jpg"
   ]
  ],
- "dupont": [
-  [
-   "capoulade3",
-   "<b>Temsilî.</b> Aynı bulvardaki bir öğrenci kahvesinin terası. Dupont değil.",
-   "Willem van de Poll, Nationaal Archief, 1948, CC0.",
-   "https://commons.wikimedia.org/wiki/File:Een_terras_in_Parijs,_met_studenten_en_een_ober,_Bestanddeelnr_254-2106.jpg"
-  ]
- ],
  "julien": [
   [
    "julien2",

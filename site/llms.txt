@@ -23,7 +23,7 @@ Durum bilgileri ve fotoğraf kaynakları sayfanın “Fotoğraflar ve belirsizli
 - **Châtelet metrosu** (48.8584, 2.3474; bugün de var). O gün: Meydanın altındaki aktarma istasyonu. Bugün: Açık.
 - **Saint-Jacques Kulesi** (48.858, 2.349; bugün de var). O gün: Yıkılmış bir kiliseden kalan gotik çan kulesi. Bugün: Yerinde.
 - **Café de l’Écluse** (48.853984, 2.343528; artık yok). O gün: 15 quai des Grands-Augustins. Mavnacıların kahvesiydi, Şubat 1951’de kabare oldu. Bugün: Kabare 1975’te kapandı, yerinde 1978’den 2017’ye kadar bir şarap barı vardı. Bugün aynı adreste Wine O’Clock adlı şarap ve tapas barı var.
-- **Dupont** (48.850414, 2.342933; artık yok, konum yaklaşık). O gün: Dupont bir kahve zinciriydi. En yakın aday 25 boulevard Saint-Michel’deki Dupont-Latin, eski adıyla Soufflet. Avenue de Wagram’da da bir şubesi vardı. Bugün: Zincir artık yok. En yakın aday olan 25 boulevard Saint-Michel’de bugün Kilo Shop adlı ikinci el giyim mağazası var.
+- **Dupont** (48.843392, 2.324756; artık yok). O gün: Dupont bir kahve zinciriydi. Şiirdeki, Montparnasse şubesi: 70 boulevard du Montparnasse, rue du Départ köşesi, o günkü adıyla place de Rennes’in karşısı. Şair bunu 12 Temmuz 2009’da yayımlanan “Dip Dalgası” programında söylüyor. Adres, zincirin 1950 dolaylarında bastırdığı şube listesinden. Bugün: Zincir artık yok. Dupont’un yerine 1980’lerde Taverne de Maître Kanter geldi. Köşede, 68 boulevard du Montparnasse’ta bugün Hippopotamus adlı et lokantası var, 70 numarada Starbucks.
 - **Utrillo’nun bir sokağı** (48.8882, 2.3397; yeri kesin değil, konum yaklaşık). O gün: Maurice Utrillo’nun resimlerindeki Montmartre sokaklarından biri. Şiir hangisi olduğunu söylemiyor. Bugün: İşaret simgesel olarak Montmartre tepesine kondu.
 
 ## Üçüncü bölüm
