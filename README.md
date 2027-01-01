@@ -33,3 +33,7 @@ Street-level photos: `src/sokak.js`, files `site/foto/sokak-*.jpg`. Order per ca
 ## Records
 
 The verification log for both sites is `~/projects/attilailhan/docs/VERIFICATION.md`. Sources of the older street photos are in `~/projects/attilailhan/docs/street-photos.json`; the ones added on 14 December 2026 are in `docs/street-photos.json` here, with a copy of the photo script in `tools/`. Local git repository, no remote.
+
+## Lisans
+
+Kaynağı açık, ticari kullanıma kapalı. Kod PolyForm Noncommercial 1.0.0 (`LICENSE`), metin ve veri CC BY-NC-SA 4.0 (`LICENSE-CONTENT`). Alıntılar, fotoğraflar ve harita verisi gibi başkalarına ait içerik bu lisansların dışındadır; ayrıntı `NOTICE.md`, katkı koşulları `CONTRIBUTING.md`.
